@@ -6,7 +6,7 @@ Clarity is a modern, responsive landing page for a digital solutions and softwar
 
 You can view the live version of this project on GitHub Pages:
 
-- **GitHub Pages URL**: `https://mohammeddev1.github.io/clarity-css/`
+- **GitHub Pages URL**: `https://mohammed-dev4.github.io/clarity-css/`
 
 ### Features
 
@@ -29,18 +29,12 @@ You can view the live version of this project on GitHub Pages:
 ### Getting Started
 
 1. **Clone the repository**  
-   `git clone https://github.com/mohammeddev1/clarity-css.git`
+   `git clone https://github.com/mohammed-dev4/clarity-css.git`
 
 2. **Open the project**  
    Navigate into the project folder and open `index.html` in your browser, or use a local dev server (such as VS Code Live Server).
 
-3. **Deploy / Update GitHub Pages**  
+3. **Deploy / Update GitHub Pages**
    - Push your latest changes to the `main` (or `master`) branch.
    - In the GitHub repo settings, enable **Pages** for the `main` branch and `/root` folder.
-   - Your site will be available at `https://mohammeddev1.github.io/clarity-css/`.
-
- 
-
- 
-
-
+   - Your site will be available at `https://mohammed-dev4.github.io/clarity-css/`.
